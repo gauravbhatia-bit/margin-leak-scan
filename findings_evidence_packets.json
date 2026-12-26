@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "Quote-to-invoice gap",
+    "customer": "C028",
+    "euro_per_year": 2872,
+    "consistency": "100% of 31 Valves and Seals lines invoiced more than 2% below quote",
+    "evidence": [
+      "INV013556: quoted 132.23, invoiced 120.65, qty 17 (Valves)",
+      "INV019557: quoted 134.06, invoiced 122.49, qty 16 (Valves)",
+      "INV014807: quoted 201.68, invoiced 188.92, qty 14 (Valves)"
+    ],
+    "context": "Sales rep R7; same pattern on 13 customers; peers' typical gap is about 0.3%",
+    "action": "Review before next invoice run: check what was added after the quote (rebate, freight)"
+  },
+  {
+    "kind": "Quote-to-invoice gap",
+    "customer": "C014",
+    "euro_per_year": 1857,
+    "consistency": "100% of 25 Valves and Seals lines invoiced more than 2% below quote",
+    "evidence": [
+      "INV020647: quoted 130.60, invoiced 119.80, qty 18 (Valves)",
+      "INV015904: quoted 204.92, invoiced 187.42, qty 9 (Valves)",
+      "INV015905: quoted 41.61, invoiced 38.28, qty 20 (Valves)"
+    ],
+    "context": "Sales rep R7; same pattern on 13 customers; peers' typical gap is about 0.3%",
+    "action": "Review before next invoice run: check what was added after the quote (rebate, freight)"
+  },
+  {
+    "kind": "Quote-to-invoice gap",
+    "customer": "C054",
+    "euro_per_year": 1618,
+    "consistency": "100% of 23 Valves and Seals lines invoiced more than 2% below quote",
+    "evidence": [
+      "INV011382: quoted 139.62, invoiced 128.51, qty 25 (Valves)",
+      "INV011384: quoted 206.35, invoiced 190.93, qty 11 (Valves)",
+      "INV017396: quoted 134.80, invoiced 126.51, qty 16 (Valves)"
+    ],
+    "context": "Sales rep R7; same pattern on 13 customers; peers' typical gap is about 0.3%",
+    "action": "Review before next invoice run: check what was added after the quote (rebate, freight)"
+  },
+  {
+    "kind": "Discount above corridor",
+    "customer": "C022",
+    "euro_per_year": 3390,
+    "consistency": "100% of 45 lines in the last two quarters above corridor + 1.5 points",
+    "evidence": [
+      "INV018342: discount 21.9% vs corridor 18.0% (OEM, qty 18)",
+      "INV018349: discount 22.9% vs corridor 18.0% (OEM, qty 7)",
+      "INV019495: discount 22.7% vs corridor 18.0% (OEM, qty 16)"
+    ],
+    "context": "Drift of 0.9 points per quarter; no single quote looks wrong",
+    "action": "Advisor: ask sales for the reason; if none, reset the corridor at the next quote"
+  },
+  {
+    "kind": "Discount above corridor",
+    "customer": "C075",
+    "euro_per_year": 2850,
+    "consistency": "100% of 36 lines in the last two quarters above corridor + 1.5 points",
+    "evidence": [
+      "INV017559: discount 23.7% vs corridor 18.0% (OEM, qty 15)",
+      "INV019920: discount 22.5% vs corridor 18.0% (OEM, qty 18)",
+      "INV021126: discount 23.4% vs corridor 18.0% (OEM, qty 7)"
+    ],
+    "context": "Drift of 1.0 points per quarter; no single quote looks wrong",
+    "action": "Advisor: ask sales for the reason; if none, reset the corridor at the next quote"
+  },
+  {
+    "kind": "Discount above corridor",
+    "customer": "C027",
+    "euro_per_year": 2799,
+    "consistency": "98% of 46 lines in the last two quarters above corridor + 1.5 points",
+    "evidence": [
+      "INV014800: discount 22.0% vs corridor 18.0% (OEM, qty 15)",
+      "INV019544: discount 22.4% vs corridor 18.0% (OEM, qty 11)",
+      "INV019540: discount 22.6% vs corridor 18.0% (OEM, qty 8)"
+    ],
+    "context": "Drift of 0.9 points per quarter; no single quote looks wrong",
+    "action": "Advisor: ask sales for the reason; if none, reset the corridor at the next quote"
+  }
+]

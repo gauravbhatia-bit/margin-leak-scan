@@ -1,0 +1,72 @@
+[
+  {
+    "customer": "C022",
+    "segment": "OEM",
+    "product": "SP-08",
+    "qty": 8,
+    "list_price": 24.57,
+    "corridor_pct": 0.18044717476844963,
+    "corridor_price": 20.14,
+    "floor_price": 19.77,
+    "margin_at_corridor_pct": 35.7,
+    "quoted_price": 18.72,
+    "over_eur": 8.4,
+    "verdict": "above corridor: ask sales why"
+  },
+  {
+    "customer": "C022",
+    "segment": "OEM",
+    "product": "VA-01",
+    "qty": 4,
+    "list_price": 246.12,
+    "corridor_pct": 0.18044717476844963,
+    "corridor_price": 201.71,
+    "floor_price": 198.02,
+    "margin_at_corridor_pct": 25.3,
+    "quoted_price": 190.58,
+    "over_eur": 29.76,
+    "verdict": "above corridor: ask sales why"
+  },
+  {
+    "customer": "C022",
+    "segment": "OEM",
+    "product": "SP-04",
+    "qty": 4,
+    "list_price": 14.93,
+    "corridor_pct": 0.18044717476844963,
+    "corridor_price": 12.24,
+    "floor_price": 12.01,
+    "margin_at_corridor_pct": 31.7,
+    "quoted_price": 11.55,
+    "over_eur": 1.84,
+    "verdict": "above corridor: ask sales why"
+  },
+  {
+    "customer": "C004",
+    "segment": "Installer",
+    "product": "MO-07",
+    "qty": 6,
+    "list_price": 267.12,
+    "corridor_pct": 0.07005948446794452,
+    "corridor_price": 248.41,
+    "floor_price": 244.4,
+    "margin_at_corridor_pct": 27.2,
+    "quoted_price": 251.91,
+    "over_eur": 0.0,
+    "verdict": "inside corridor"
+  },
+  {
+    "customer": "C004",
+    "segment": "Installer",
+    "product": "PU-05",
+    "qty": 1,
+    "list_price": 291.49,
+    "corridor_pct": 0.07005948446794452,
+    "corridor_price": 271.07,
+    "floor_price": 266.7,
+    "margin_at_corridor_pct": 29.7,
+    "quoted_price": 268.24,
+    "over_eur": 0.0,
+    "verdict": "inside corridor"
+  }
+]

@@ -1,0 +1,9 @@
+check,lines_affected,lines_total,action
+Duplicate invoice lines,217,21906,dropped
+Missing unit cost,131,21906,excluded from margin figures
+Negative quantity without credit-note link,88,21906,excluded (returns need their own view)
+Invoiced price above 3x list price (decimal slip?),12,21906,dropped
+Quoted price above list price,0,21906,"kept, flagged"
+Missing customer or product key,0,21906,dropped
+Dates outside the export window,0,21906,dropped
+Zero or negative invoiced price,0,21906,dropped

@@ -1,0 +1,25 @@
+{
+  "gap": {
+    "planted": 14,
+    "flagged": 13,
+    "correct": 13,
+    "precision": 1.0,
+    "recall": 0.9285714285714286
+  },
+  "creep": {
+    "planted": 10,
+    "flagged": 10,
+    "correct": 10,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "unintended_total": 22006.913876007377,
+  "intended_total": 2464428.4761239924,
+  "bad_pct": 2.0314069204784078,
+  "r7_share": 84.61538461538461,
+  "price_check": {
+    "lines_last_quarter": 3474,
+    "alert_rate_creep_customers": 1.0,
+    "alert_rate_normal_customers": 0.031961917715062904
+  }
+}
